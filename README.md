@@ -1,2 +1,2 @@
 # Quiz_App
- make quiz App in React.js. We will create Quiz App using HTM, CSS and React JS step by step.
+ Make a simple, responsive Quiz App using HTML, CSS, and React.js. This README explains what the project does, how to set it up, the folder layout, and how to customize it.
